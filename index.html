@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fiesta 18 - Fotos</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="card">
+      <header class="head">
+        <div class="badge">18</div>
+        <div class="txt">
+          <h1>Album de fotos</h1>
+          <p>Presiona el boton, toma la foto y se guarda en el Drive.</p>
+        </div>
+      </header>
+
+      <div class="preview" aria-label="Vista previa">
+        <img id="previewImg" alt="Foto">
+        <div id="previewPlaceholder" class="placeholder">Tu foto aparecera aqui</div>
+      </div>
+
+      <button id="takeBtn" class="btn" type="button">Tomar foto</button>
+
+      <p id="status" class="status" aria-live="polite"></p>
+
+      <input id="fileInput" class="hidden" type="file" accept="image/*" capture="environment">
+    </section>
+
+    <footer class="foot">
+      <span>Fiesta 18</span>
+      <span class="dot">•</span>
+      <span>Negro + Dorado + Plomo</span>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
